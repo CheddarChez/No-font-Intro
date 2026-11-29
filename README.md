@@ -121,5 +121,7 @@ Hello my name is Oliver but yall can call me Riddle(check my enpronouns for more
 ⟡ Byler shippers 
 
 ⟡ proshippers
+<img width="300" height="40" alt="image" src="https://github.com/user-attachments/assets/147d4347-202e-40bd-a712-2e7a76e45e66" />
+
 <img width="2047" height="439" alt="image" src="https://github.com/user-attachments/assets/9d581f8e-ef2f-448c-a575-a1d927694511" />
 

@@ -1,4 +1,6 @@
+<img width="2047" height="439" alt="image" src="https://github.com/user-attachments/assets/0a5ddcef-83be-4d56-9520-d1748f26f07e" />
 
+# Introduction 
 Hello my name is Oliver but yall can call me Riddle(check my enpronouns for more information) here are some basic information about me!
 
 

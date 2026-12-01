@@ -29,6 +29,8 @@ Hello my name is Oliver but yall can call me Riddle(check my enpronouns for more
 
 ⟡ SIX
 
+⟡ Buddy
+
 ⟡ Twst
 
 ⟡ Toh
@@ -124,7 +126,8 @@ Hello my name is Oliver but yall can call me Riddle(check my enpronouns for more
 ⟡ Byler shippers 
 
 ⟡ proshippers
-<img width="300" height="40" alt="image" src="https://github.com/user-attachments/assets/147d4347-202e-40bd-a712-2e7a76e45e66" />
+<img width="1280" height="300" alt="image" src="https://github.com/user-attachments/assets/c32aca37-be62-48e7-9aec-9ef240958734" />
+<img width="1280" height="242" alt="image" src="https://github.com/user-attachments/assets/476eb4ad-ed41-4e2c-9daf-4721c78f442b" />
 
-<img width="2047" height="439" alt="image" src="https://github.com/user-attachments/assets/9d581f8e-ef2f-448c-a575-a1d927694511" />
+
 
